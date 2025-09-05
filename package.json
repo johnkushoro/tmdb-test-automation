@@ -1,0 +1,36 @@
+{
+  "name": "tmdb-test-automation",
+  "version": "1.0.0",
+  "description": "Automated test framework for The Movie DB using Playwright",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report",
+    "report:allure": "npx allure generate allure-results --clean && npx allure open",
+    "report:allure-generate": "npx allure generate allure-results --clean",
+    "report:allure-serve": "npx allure serve allure-results",
+    "install:browsers": "npx playwright install",
+    "install:allure": "npm install -g allure-commandline"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "tmdb",
+    "page-object-model"
+  ],
+  "author": "Test Engineer",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "dotenv": "^16.3.1"
+  },
+  "dependencies": {
+    "allure-playwright": "^2.9.2"
+  }
+}
